@@ -31,9 +31,6 @@ const handleNavClick = (element) => {
 };
 
 
-
-
-
 const removeActive = () => {
     const lessonButtons = document.querySelectorAll(".lesson-btn");
 
@@ -83,32 +80,7 @@ const removeActive = () => {
         };
         
            
-// "id": 1,
-// "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
-// "price": 109.95,
-// "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
-// "category": "men's clothing",
-// "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-// "rating": {
-// "rate": 3.9,
-// "count": 120
-
-
-
-
-// let allProducts = [];
-
-// const loadingTrending=()=>{
-//     const url=`https://fakestoreapi.com/products`;
-//     fetch(url)    .then(res=>res.json())
-//     .then(data=>displayTrending(data))
-        
-// };
-
-
-
-
-const displayAllProducts=(products,btn)=>{
+        const displayAllProducts=(products,btn)=>{
     const allProductsContainer=document.getElementById('products-container');
     allProductsContainer.innerHTML='';
 
@@ -152,11 +124,9 @@ const displayAllProducts=(products,btn)=>{
     });
 
   
-//  removeActive();
+
 
 };
-
-
 
 const displayElectronics = (btn) => {
 
@@ -210,65 +180,6 @@ const displayWomensClothing = (btn) => {
     );
     displayAllProducts(filtered);
 };
-
-
-// const displayElectronics=(prod)=>{ 
-//     const electronicsContainer=document.getElementById('products-container');
-//     const electronicsDiv=document.createElement('div');
-//     electronicsDiv.innerHTML=`
-//      <div class="card bg-base-100 w-96 h-full hover:shadow-2xl shadow-xl py-5 px-5">
-//   <figure>
-//     <img
-//       src="${prod.image}"
-//       alt="Shoes" />
-//   </figure>
-//   <div class="card-body mt-10">
-//    <div class="flex justify-between">
-//      <h2 class="card-title bg-blue-200 w-1/2 px-3 rounded-xl">
-//       ${prod.category.electronics}
-//         </h2>
-
-//         <div class="text-slate-700 font-semibold"><i class="fa-solid fa-star text-yellow-400 px-5"></i>${prod.rating.rate}(${prod.rating.count})</div>
-
-//    </div>
-//     <p>${prod.title}</p>
-//     <div class="flex justify-between px-6  my-5">
-//         <button class="btn btn-outline btn-primary rounded-xl"><i class="fa-regular fa-eye"></i>Details</button>
-      
-//       <button class="btn btn-active btn-primary rounded-xl "><i class="fa-solid fa-cart-shopping"></i>Add</button>
-//     </div>
-//   </div>
-// </div>
-
-//     `;
-//     electronicsContainer.appendChild(electronicsDiv);
-//  }
-
-
-// category
-// : 
-// "women's clothing"
-// description
-// : 
-// "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates"
-// id
-// : 
-// 15
-// image
-// : 
-// "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png"
-// price
-// : 
-// 56.99
-// rating
-// : 
-// {rate: 2.6, count: 235}
-// title
-// : 
-// "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats"
-// [[Prototype]]
-// : 
-
 
 const displayTrending=(products)=>{
 
