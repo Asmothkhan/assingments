@@ -16,6 +16,18 @@ const loadingTrending = () => {
 };
 
 
+
+const removeActive = () => {
+    const lessonButtons = document.querySelectorAll(".lesson-btn");
+
+    lessonButtons.forEach(btn => {
+        btn.classList.remove("btn-primary");
+        btn.classList.add("btn-outline");
+    });
+};
+
+
+
      const loadingProductDetails=async(id)=>{
         const url = `https://fakestoreapi.com/products/${id}`;
         // console.log(url);
@@ -79,9 +91,15 @@ const loadingTrending = () => {
 
 
 
-const displayAllProducts=(products)=>{
+const displayAllProducts=(products,btn)=>{
     const allProductsContainer=document.getElementById('products-container');
     allProductsContainer.innerHTML='';
+
+      if(btn){
+        removeActive();
+        btn.classList.remove("btn-outline");
+        btn.classList.add("btn-primary");
+    }
    
 
     products.forEach(product => {
@@ -117,13 +135,19 @@ const displayAllProducts=(products)=>{
     });
 
   
-
+//  removeActive();
 
 };
 
 
 
-const displayElectronics = () => {
+const displayElectronics = (btn) => {
+
+    removeActive();
+
+      btn.classList.remove("btn-outline");
+    btn.classList.add("btn-primary");
+
     const filtered = allProducts.filter(
         product => product.category === "electronics"
     );
@@ -131,21 +155,39 @@ const displayElectronics = () => {
     displayAllProducts(filtered);
 };
 
-const displayJewelery = () => {
+const displayJewelery = (btn) => {
+
+   removeActive();
+
+      btn.classList.remove("btn-outline");
+    btn.classList.add("btn-primary");
+
     const filtered = allProducts.filter(
         product => product.category === "jewelery"
     );
     displayAllProducts(filtered);
 };
 
-const displayMensClothing = () => {
+const displayMensClothing = (btn) => {
+
+       removeActive();
+
+      btn.classList.remove("btn-outline");
+    btn.classList.add("btn-primary");
+
     const filtered = allProducts.filter(
         product => product.category === "men's clothing"
     );
     displayAllProducts(filtered);
 };
 
-const displayWomensClothing = () => {
+const displayWomensClothing = (btn) => {
+
+       removeActive();
+
+      btn.classList.remove("btn-outline");
+    btn.classList.add("btn-primary");
+
     const filtered = allProducts.filter(
         product => product.category === "women's clothing"
     );

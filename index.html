@@ -7,6 +7,8 @@
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -71,13 +73,13 @@
     <h2 class="text-4xl font-bold mt-10 text-center">Our Products</h2>
     <div id="all-button" class="mt-5 mb-5 text-center">
 
-         <button  onclick="displayAllProducts(allProducts)" id="" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold ">All</button>
+         <button  onclick="displayAllProducts(allProducts,this)" id="" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold active lesson-btn">All</button>
        
         
-        <button onclick="displayElectronics()" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold ">Electronics</button>
-        <button onclick="displayJewelery()" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold ">Jewelery</button>
-        <button onclick="displayMensClothing()" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold ">Men's Clothing</button>
-        <button onclick="displayWomensClothing()" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold ">Women's Clothing</button>
+        <button onclick="displayElectronics(this)" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold  lesson-btn">Electronics</button>
+        <button onclick="displayJewelery(this)" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold active lesson-btn">Jewelery</button>
+        <button onclick="displayMensClothing(this)" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold active lesson-btn">Men's Clothing</button>
+        <button onclick="displayWomensClothing(this)" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold active lesson-btn">Women's Clothing</button>
     </div>
     <div>
         <div id="products-container" class="px-20 lg:grid grid-cols-3 gap-5 ">
