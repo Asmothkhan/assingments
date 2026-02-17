@@ -26,10 +26,10 @@
   <!-- Large Screen Center Menu -->
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1 text-xl">
-      <li><a onclick="showHome()">Home</a></li>
-      <li ><a onclick="showProducts()">Product</a></li>
-      <li><a>About</a></li>
-      <li><a>Contact</a></li>
+      <li><a onclick="handleNavClick(this); showHome()" class="nav-btn">Home</a></li>
+      <li ><a onclick="handleNavClick(this); showProducts()" class="nav-btn">Product</a></li>
+      <li><a class="nav-btn">About</a></li>
+      <li><a class="nav-btn">Contact</a></li>
     </ul>
   </div>
 
@@ -58,7 +58,7 @@
         <button id="home-container1"><a onclick="showHome()">Home</a></button>
         <!-- <li><a href="javascript:void(0)" onclick="showProducts()">Product</
             a></li> -->
-    <button onclick="showProducts()">Product</button>
+    <button onclick="showProducts()" class="nav-btn">Product</button>
         <button><a>About</a></button>
         <button><a>Contact</a></button>
       </div>
@@ -159,6 +159,71 @@
   </div>
 </dialog>
 
+<footer class="bg-slate-800 px-30 py-20">
+  <section class="lg:grid grid-cols-4 gap-10">
+    <div>
+      <h2 class="text-3xl font-bold mb-5 text-blue-700">SwiftCart</h2>
+      <p class="text-xl text-slate-400">Your one-stop shop for all your fashion and lifestyle needs.Quality products,fast delivery, and excellent support.
+      </p>
+    </div>
+    <div class="text-xl ">
+      <ul>
+        <h3 class="text-slate-400 py-2">QUICK LINKS</h3>
+
+        <li class="text-slate-200 py-2"><a href="">Home</a></li>
+        <li class="text-slate-200 py-2"><a href="">Products</a></li>
+        <li class="text-slate-200 py-2"><a href="">About</a></li>
+        <li class="text-slate-200 py-2"><a href="">Contract</a></li>
+        <!-- <li class="text-slate-200 py-2" <a></a>>Home</li>
+        <li class="text-slate-200 py-2" <a></a>>Products </li>
+        <li class="text-slate-200 py-2" <a></a>>About </li>
+        <li class="text-slate-200 py-2" <a></a>>Contract </li> -->
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-slate-400 py-2">SUPPORT</h3>
+      <ul>
+        <li class="text-slate-200 py-2">FAQ</li>
+        <li class="text-slate-200 py-2">Shipping</li>
+        <li class="text-slate-200 py-2">Returns</li>
+        <li class="text-slate-200 py-2">Privacy Policy</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-slate-400 py-2">SUBSCRIBE TO OUR NEWSLETTER</h3>
+      <P class="text-slate-200 py-2">The latest news, articles, and resources, sent to your inbox weekly.</P>
+      <div class="flex gap-2">
+        <input class="bg-slate-200  rounded-xl px-2 text-center" type="email" name="" id="" placeholder="Enter your email">
+        <button class="btn btn-active btn-primary rounded-xl px-3 mt-3 py-5 text-xl p-2">Subscribe</button>
+      </div>
+    </div>
+
+  </section>
+  <hr class="text-slate-600 mt-5">
+
+ <section class="flex justify-between mt-10 py-10">
+  <div>
+  <p class="text-slate-300">&copy; 2026 SwiftCart,Inc. All rights reserved.</p>
+  </div>
+  <div class="text-slate-300 text-2xl">
+
+   <ul class="flex gap-2">
+    <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+    <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+    <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+    <li><a href=""> <i class="fa-brands fa-linkedin"></i></a></li>
+    <li><a href=""><i class="fa-regular fa-envelope"></i></a></li>
+  </ul>
+   
+
+  </div>
+ </section>
+
+</footer>
+
+
  
  
 
@@ -167,27 +232,3 @@
 </html>
 
 
-      <!-- <div class="card bg-base-100 w-96 shadow-sm shadow-xl py-5 px-5">
-  <figure>
-    <img
-      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-      alt="Shoes" />
-  </figure>
-  <div class="card-body">
-   <div class="flex justify-between">
-     <h2 class="card-title bg-blue-200 w-1/3 px-3 rounded-xl">
-      Card Title
-        </h2>
-
-        <div class="text-slate-700 font-semibold"><i class="fa-solid fa-star text-yellow-400 px-5"></i>4.1(250)</div>
-
-   </div>
-    <p>clothihng description Lorem, ipsum dolor Lorem, ipsum dolor.</p>
-    <div class="flex justify-between px-6  my-5">
-        <button class="btn btn-outline btn-primary rounded-xl"><i class="fa-regular fa-eye"></i>Details</button>
-      
-      <button class="btn btn-active btn-primary rounded-xl "><i class="fa-solid fa-cart-shopping"></i>Add</button>
-    </div>
-  </div>
-</div>
-         -->

@@ -15,6 +15,23 @@ const loadingTrending = () => {
         });
 };
 
+    const removeNavActive = () => {
+    const navButtons = document.querySelectorAll(".nav-btn");
+
+    navButtons.forEach(btn => {
+        btn.classList.remove("text-blue-600");
+        btn.classList.remove("font-bold");
+    });
+};
+
+const handleNavClick = (element) => {
+    removeNavActive();
+    element.classList.add("text-blue-600");
+    element.classList.add("font-bold");
+};
+
+
+
 
 
 const removeActive = () => {
