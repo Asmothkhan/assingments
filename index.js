@@ -254,6 +254,10 @@ const displayWomensClothing = (btn) => {
 
 
 const displayTrending=(products)=>{
+
+    const trendingContainer=document.getElementById('trending-container');
+        trendingContainer.innerHTML="";
+
     products.forEach(product => {
         // console.log(product);
         // displayAllProducts(product);
@@ -261,7 +265,7 @@ const displayTrending=(products)=>{
         if(product.rating.rate >4.6){
             
 
-          const trendingContainer=document.getElementById('trending-container');
+          
     const trendingDiv=document.createElement('div');
     trendingDiv.innerHTML=`
           <div class="card bg-base-100 w-96 h-full hover:shadow-2xl shadow-xl py-5 px-5">
@@ -281,7 +285,7 @@ const displayTrending=(products)=>{
    </div>
     <p>${product.title}</p>
     <div class="flex justify-between px-6  my-5">
-        <button class="btn btn-outline btn-primary rounded-xl"><i class="fa-regular fa-eye"></i>Details</button>
+        <button onclick="loadingProductDetails(${product.id})" class="btn btn-outline btn-primary rounded-xl"><i class="fa-regular fa-eye"></i>Details</button>
       
       <button class="btn btn-active btn-primary rounded-xl "><i class="fa-solid fa-cart-shopping"></i>Add</button>
     </div>
@@ -291,6 +295,7 @@ const displayTrending=(products)=>{
     `;
     trendingContainer.appendChild(trendingDiv);}
     });
+
 
   showHome();
     
