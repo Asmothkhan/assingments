@@ -196,7 +196,7 @@ const displayTrending=(products)=>{
           
     const trendingDiv=document.createElement('div');
     trendingDiv.innerHTML=`
-          <div class="card bg-base-100 w-96 h-full hover:shadow-2xl shadow-xl py-5 px-5">
+          <div class="card bg-base-100 w-96 h-full hover:shadow-2xl shadow-xl py-5 px-5 mb-4 text-center">
   <figure>
     <img
       src="${product.image}"

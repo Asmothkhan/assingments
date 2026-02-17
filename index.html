@@ -41,7 +41,7 @@
     </a>
 
      <!-- Mobile Dropdown -->
-    <div class="dropdown lg:hidden">
+    <div class="dropdown lg:hidden text-center justify-center px-4">
       <div tabindex="0" role="button" class="btn btn-ghost">
         <svg xmlns="http://www.w3.org/2000/svg" 
           class="h-5 w-5" fill="none" viewBox="0 0 24 24" 
@@ -55,11 +55,11 @@
 
       <div tabindex="0" 
           class="menu menu-sm dropdown-content 
-          bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow text-center justify-center">
-        <button id="home-container1"><a onclick="handleNavClick(this); showHome()">Home</a></button>
-    <button onclick="handleNavClick(this); showProducts()" class="nav-btn">Product</button>
-        <button><a onclick="handleNavClick(this)">About</a></button>
-        <button><a onclick="handleNavClick(this)">Contact</a></button>
+          bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow  ">
+        <button id="home-container1"><a onclick="handleNavClick(this); showHome()" class="text-xl py-2 nav-btn ">Home</a></button>
+    <button onclick="handleNavClick(this); showProducts()" class="nav-btn text-xl py-2">Product</button>
+        <button><a onclick="handleNavClick(this)" class="nav-btn text-xl py-2">About</a></button>
+        <button><a onclick="handleNavClick(this)" class="nav-btn text-xl py-2">Contact</a></button>
       </div>
     </div>
   </div>
@@ -81,7 +81,7 @@
         <button onclick="displayWomensClothing(this)" class="btn btn-outline btn-primary rounded-2xl mx-4 mt-5 text-xl font-bold active lesson-btn">Women's Clothing</button>
     </div>
     <div>
-        <div id="products-container" class="px-20 lg:grid grid-cols-3 gap-5 ">
+        <div id="products-container" class="px-20 grid grid-cols-1 lg:grid-cols-3 gap-6 justify-items-center">
 
         </div>
     </div>
@@ -135,9 +135,8 @@
 
  <section>
     <h2 class="text-3xl font-bold px-5 mb-5">Trending Now</h2>
-    <div id="trending-container" class="  px-20 lg:grid grid-cols-3 gap-5 ">
+    <div id="trending-container" class="grid grid-cols-1  lg:grid-cols-3 gap-6 justify-items-center">
 
-  
     </div>
  </section>
 
